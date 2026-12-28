@@ -2,7 +2,7 @@ enum Client { Standard, Loyal, Partner }
 
 // in percent
 fn discount(client: Client) -> int {
-  match client { Standard => 0, Loyal => 5, Partner => 10 }
+  match client { Standard => 0, Loyal => 5, Partner => 15 }
 }
 
 fn left(client: Client, amount: int) -> int {
