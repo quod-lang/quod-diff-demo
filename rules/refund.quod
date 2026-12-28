@@ -1,0 +1,9 @@
+// What is given back for an order that is returned, by the number of days since it was delivered.
+fn refund(paid: int, days: int) -> int
+  requires paid >= 0 && days >= 0
+  ensures result == if days <= 14 { paid } else { if days <= 30 { paid / 2 } else { 0 } }
+{
+  if days <= 14 { return paid; }
+  if days <= 30 { return paid / 2; }
+  return 0;
+}
